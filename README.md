@@ -1,207 +1,140 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=0,2,2,5,30&height=300&section=header&text=JustLachin&fontSize=90&fontColor=ffffff&animation=twinkling&fontAlignY=55&desc=Vibe%20Coder%20%E2%9A%A1%20%7C%20Ahiska%20Turk%20%F0%9F%90%BA%20%7C%2021%20y%2Fo%20%F0%9F%94%A5&descSize=20&descAlignY=75&stroke=FF6B35&strokeWidth=2" width="100%"/>
-</div>
+&#x20;\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B0000,100\:FF4500&height=230&section=header&text=JUSTLACHIN&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Not%20your%20average%20developer.&descAlignY=60&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,50:8B0000,100\:FF4500\&height=230\&section=header\&text=JUSTLACHIN\&fontSize=75\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Not%20your%20average%20developer.\&descAlignY=60\&descSize=18)" width="100%"/>
+
+### `Too much attitude. Too much coffee. Not enough sleep.`
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=18&duration=2500&pause=800&color=FF4500&center=true&vCenter=true&width=600&lines=Probably+debugging+something.;Probably+breaking+something+else.;Works+on+my+machine.+Skill+issue.;I+turn+caffeine+into+commits.;Your+favorite+developer](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=800\&size=18\&duration=2500\&pause=800\&color=FF4500\&center=true\&vCenter=true\&width=600\&lines=Probably+debugging+something.;Probably+breaking+something+else.;Works+on+my+machine.+Skill+issue.;I+turn+caffeine+into+commits.;Your+favorite+developer)'s+favorite+problem." />
+
+\<br/>
 
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/241765440-80728820-e06b-4f96-9c9e-9df46f0cc0a5.gif" width="100%" />
-</div>
+\
 
----
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=28&duration=3000&pause=800&color=FF6B35&center=true&vline=true&width=700&height=60&lines=%E2%9A%A1%20VIBE%20CODER%20%E2%9A%A1;%F0%9F%90%BA%20AHISKA%20TURK%20%F0%9F%90%BA;Kok%20Tengri%20--%20Ancient%20Spirit%20%F0%9F%8C%8C;%F0%9F%94%A5%20BUILDING%20THE%20FUTURE%20%F0%9F%94%A5;%F0%9F%87%B9%F0%9F%87%B7%20ANTALYA%20REPRESENT%20%F0%9F%87%B9%F0%9F%87%B7" alt="Typing SVG" />
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/213910842-5a320d6b-e48f-4d41-a901-0e6a357e8dae.gif" width="480" />
-</div>
+\</div>
 
 ---
 
-<div align="center">
-
-## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30"/> WHO IS JUSTLACHIN?
-
-</div>
-
-<table align="center" border="0">
-<tr>
-<td width="55%">
+## WHO THE HELL IS THIS GUY?
 
 ```js
-const JustLachin = {
+const Lachin = {
+    username: "JustLachin",
+    location: "Antalya, Türkiye 🇹🇷",
+    role: "Developer / Professional Menace",
 
-  // ─── IDENTITY ──────────────────────
-  name:       "Lachin",
-  username:   "JustLachin",
-  age:         21,
-  location:   "Antalya, Türkiye 🇹🇷",
+    languages: [
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "CSS"
+    ],
 
-  // ─── ROOTS ─────────────────────────
-  ethnicity:  "Ahiska Turk 🐺",
-  religion:     "𐰚𐰇𐰚 𐱅𐰭𐰼𐰃 — Goktengri 🌌",
+    tools: [
+        "React",
+        "Vue",
+        "Node.js",
+        "Docker",
+        "Firebase",
+        "Git"
+    ],
 
-  // ─── CODE LIFE ─────────────────────
-  title:      "Vibe Coder ⚡",
-  codingHours: "3AM → sunrise",
-  style:      "no plan, pure instinct",
-  specialty:  "making ugly ideas beautiful",
+    workingOn: "Something unnecessarily complicated",
+    sleeping: false,
+    touchingGrass: false,
 
-  // ─── MINDSET ───────────────────────
-  philosophy: "Code with soul. Ship with swagger.",
-  motto:      "The wolf hunts alone. Builds legendary.",
-  building:   "Something the world isn't ready for 🚀",
-
-  // ─── OPEN TO ───────────────────────
-  openTo: ["wild collabs", "chaos projects", "impossible ideas"],
-
+    philosophy: "If it works, don't fucking touch it.",
 };
 ```
 
-</td>
-<td width="45%" align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/248884004-af212da4-8588-4d7c-8400-16e56f2746a0.gif" width="300" />
-
-<br/><br/>
-
-> *"I don't follow the stack.*
-> *The stack follows the vibe."*
-
-<br/>
-
-[![GitHub followers](https://img.shields.io/github/followers/JustLachin?label=Wolves%20Following&style=for-the-badge&color=FF6B35&labelColor=0d1117&logo=github)](https://github.com/JustLachin)
-
-</td>
-</tr>
-</table>
+> I'm not saying I'm better than everyone.
+>
+> I'm just saying the competition looks interesting from up here.
 
 ---
 
-<div align="center">
+## THE DAMAGE I CAN DO
 
-## <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="35"/> TECH ARSENAL
+\<div align="center">
 
-<br/>
+\<img src="[https://skillicons.dev/icons?i=js,ts,python,html,css,react,vue,nodejs,docker,firebase,git,github&theme=dark](https://skillicons.dev/icons?i=js,ts,python,html,css,react,vue,nodejs,docker,firebase,git,github\&theme=dark)" />
 
-**— LANGUAGES —**
+\</div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="65" title="JavaScript"/>
-&nbsp;
-<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="65" title="CSS3"/>
-&nbsp;
-<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="65" title="Python"/>
-&nbsp;
-<img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="65" title="TypeScript"/>
+I write code, break things, fix them, and occasionally pretend the whole thing was intentional.
 
-<br/><br/>
+My development cycle:
 
-**— FRAMEWORKS & TOOLS —**
-
-<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="65" title="React"/>
-&nbsp;
-<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="65" title="Git"/>
-&nbsp;
-<img src="https://user-images.githubusercontent.com/74038190/212281756-450d3ffa-9335-4b98-a965-db8a18fee927.gif" width="65" title="Node.js"/>
-&nbsp;
-<img src="https://user-images.githubusercontent.com/74038190/212280805-9bcb336b-8c55-46a8-abf8-ff286ab55472.gif" width="65" title="Docker"/>
-&nbsp;
-<img src="https://user-images.githubusercontent.com/74038190/212280823-79088828-a258-4a4d-8d6c-96315d5a07af.gif" width="65" title="Firebase"/>
-&nbsp;
-<img src="https://user-images.githubusercontent.com/74038190/212281763-e6ecd7ef-c4aa-45b6-a97c-f33f6bb592bd.gif" width="65" title="Vue"/>
-&nbsp;
-<img src="https://user-images.githubusercontent.com/74038190/212281780-0afd9616-8310-46e9-a898-c4f5269f1387.gif" width="65" title="Redux"/>
-
-</div>
+1. Get an idea at 3 AM.
+2. Decide it's going to change the world.
+3. Write questionable code.
+4. Spend 4 hours fixing a semicolon.
+5. Ship it anyway.
+6. Refuse to elaborate.
 
 ---
 
-<div align="center">
+## GITHUB FLEX ZONE
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="35"/> GITHUB STATS
+\<div align="center">
 
-<br/>
+\<img height="165" src="[https://github-readme-stats-orcin-iota-76.vercel.app/api?username=JustLachin&show_icons=true&theme=transparent&hide_border=true&title_color=FF4500&icon_color=FF4500&text_color=ffffff&count_private=true](https://github-readme-stats-orcin-iota-76.vercel.app/api?username=JustLachin\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=FF4500\&icon_color=FF4500\&text_color=ffffff\&count_private=true)"/>
 
-<img src="https://github-readme-stats-orcin-iota-76.vercel.app/api?username=JustLachin&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF6B35&icon_color=FF6B35&text_color=c9d1d9&ring_color=FF6B35&count_private=true" height="165"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=JustLachin&theme=radical&hide_border=true&background=0d1117&ring=FF6B35&fire=FF6B35&currStreakLabel=FF6B35&sideLabels=c9d1d9&dates=888" height="165"/>
+\<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=JustLachin&theme=transparent&hide_border=true&ring=FF4500&fire=FF4500&currStreakLabel=FF4500&sideLabels=ffffff&dates=888888](https://github-readme-streak-stats.herokuapp.com/?user=JustLachin\&theme=transparent\&hide_border=true\&ring=FF4500\&fire=FF4500\&currStreakLabel=FF4500\&sideLabels=ffffff\&dates=888888)"/>
 
-<br/><br/>
+\<br/>
 
-<img src="https://github-readme-stats-orcin-iota-76.vercel.app/api/top-langs/?username=JustLachin&layout=donut&theme=radical&hide_border=true&bg_color=0d1117&title_color=FF6B35&text_color=c9d1d9&langs_count=8&cache_seconds=1800" height="200"/>
+\<img width="65%" src="[https://github-readme-stats-orcin-iota-76.vercel.app/api/top-langs/?username=JustLachin&layout=compact&theme=transparent&hide_border=true&title_color=FF4500&text_color=ffffff](https://github-readme-stats-orcin-iota-76.vercel.app/api/top-langs/?username=JustLachin\&layout=compact\&theme=transparent\&hide_border=true\&title_color=FF4500\&text_color=ffffff)"/>
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JustLachin&bg_color=0d1117&color=FF6B35&line=FF6B35&point=ffffff&area=true&hide_border=true" width="90%"/>
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## A MESSAGE TO THE INDUSTRY
 
-## 🐺 THE WOLF CODE
+```bash
+$ whoami
 
-<img src="https://user-images.githubusercontent.com/74038190/236119160-976a0405-caa7-470c-9356-16d43402ea0a.gif" width="480"/>
+JustLachin
 
-<br/>
+$ cat philosophy.txt
 
-```
-𐰚𐰇𐰚 𐱅𐰭𐰼𐰃
-─────────────────────────────────────────────────────────────
-The Ahiska carried fire through centuries of exile.
-The wolf does not ask for permission to run.
-I carry that same fire — into every repo I touch.
+I don't chase trends.
+I don't worship frameworks.
+I don't write code to impress strangers.
 
-Built different. Coded with vibe. Blessed by Tengri.
-─────────────────────────────────────────────────────────────
+I build shit because I can.
+I break shit because I learn.
+I ship shit because perfection is a scam.
+
+And yes, I probably know what I'm doing.
+
+Probably.
 ```
 
-</div>
-
 ---
 
-<div align="center">
+## OPEN SOURCE? COLLABS? CHAOS?
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122065-2f028bae-25d6-4a3c-bc9f-175394ed5011.png" width="30"/> HIT ME UP
+Got an interesting idea?
 
-<br/>
+Something weird? Something ambitious? Something that probably shouldn't work?
 
-<a href="https://github.com/JustLachin">
-  <img src="https://user-images.githubusercontent.com/74038190/235294002-8aafea24-3179-45af-91d9-412ad7ff5359.gif" width="60" title="GitHub"/>
-</a>
-&nbsp;&nbsp;
-<a href="#">
-  <img src="https://user-images.githubusercontent.com/74038190/235294007-de441046-823e-4eff-89bf-d4df52858b65.gif" width="60" title="LinkedIn"/>
-</a>
-&nbsp;&nbsp;
-<a href="#">
-  <img src="https://user-images.githubusercontent.com/74038190/235294010-ec412ef5-e3da-4efa-b1d4-0ab4d4638755.gif" width="60" title="Twitter/X"/>
-</a>
-&nbsp;&nbsp;
-<a href="#">
-  <img src="https://user-images.githubusercontent.com/74038190/235294015-47144047-25ab-417c-af1b-6746820a20ff.gif" width="60" title="Discord"/>
-</a>
+**Now we're talking.**
 
-<br/><br/>
+I'm always interested in interesting projects, collaborations and people who know how to think outside the fucking box.
 
-> *The wolf runs alone — but always leaves the door open for the right pack.* 🐺
+\<div align="center">
 
-<br/>
+\<a href="[https://github.com/JustLachin](https://github.com/JustLachin)"> \<img src="[https://img.shields.io/badge/COME%20FIND%20ME-GITHUB-FF4500?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/COME%20FIND%20ME-GITHUB-FF4500?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-<img src="https://user-images.githubusercontent.com/74038190/212746035-d5c61762-973c-44c0-aec7-887f3b7690e3.gif" width="380"/>
+\<br/>\<br/>
 
-<br/><br/>
+### `Stay curious. Stay dangerous. Ship relentlessly.`
 
-![Profile Views](https://komarev.com/ghpvc/?username=JustLachin&style=for-the-badge&color=FF6B35&label=WOLVES+VISITED&abbreviated=true)
+\<sub>Made with caffeine, questionable decisions and an unreasonable amount of confidence.\</sub>
 
-<br/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B0000,100\:FF4500&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,50:8B0000,100\:FF4500\&height=120\&section=footer)" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer" width="100%"/>
-
-</div>
+\</div>
