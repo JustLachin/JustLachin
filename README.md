@@ -7,8 +7,6 @@
 I'm Lachin.  
 I write code and make questionable life decisions.
 
-**Professional yapma beni kendine aşık.**
-
 <img src="https://skillicons.dev/icons?i=rust,python,cpp,c,cs,html,css,javascript,nodejs,php&theme=dark" />
 
 ### things I'm good at:
