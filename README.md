@@ -1,114 +1,155 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:8B0000,100:FF2400&height=240&section=header&text=JUSTLACHIN&fontSize=85&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=THE%20PROBLEM%20IS%20PROBABLY%20YOU&descAlignY=62&descSize=17" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:450000,70:990000,100:000000&height=260&section=header&text=JUSTLACHIN&fontSize=90&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=YOUR%20FAVORITE%20DEVELOPER](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,35:450000,70:990000,100:000000\&height=260\&section=header\&text=JUSTLACHIN\&fontSize=90\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=YOUR%20FAVORITE%20DEVELOPER)'S%20WORST%20NIGHTMARE&descAlignY=62&descSize=13" width="100%"/>
 
-### I DON'T CHASE THE HYPE. THE HYPE IS BUSY CHASING ME.
+# I DON'T COMPETE. I MAKE COMPARISONS UNCOMFORTABLE.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=17&duration=2000&pause=600&color=FF3333&center=true&vCenter=true&width=650&lines=Too+talented+to+be+this+lazy.;Too+lazy+to+explain+myself.;Your+code+has+trust+issues.;I'm+the+plot+twist+in+your+debugging+session.;Humility+is+still+in+beta." />
+*Some people write code. Others write history. I occasionally write bugs that deserve their own documentary.*
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=16&duration=1800&pause=500&color=FF3333&center=true&vCenter=true&width=700&lines=Professionally+unimpressed.;Ego%3A+Production+Ready.;Humility%3A+404+Not+Found.;I+debug+your+expectations.;Not+everyone+is+built+for+this.;Unfortunately%2C+I+am](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=800\&size=16\&duration=1800\&pause=500\&color=FF3333\&center=true\&vCenter=true\&width=700\&lines=Professionally+unimpressed.;Ego%3A+Production+Ready.;Humility%3A+404+Not+Found.;I+debug+your+expectations.;Not+everyone+is+built+for+this.;Unfortunately%2C+I+am)." />
 
-<img src="https://komarev.com/ghpvc/?username=JustLachin&style=for-the-badge&color=8B0000&label=PEOPLE+WHO+STALK+ME" />
+\<br/>
 
-</div>
+\<img src="[https://komarev.com/ghpvc/?username=JustLachin&style=for-the-badge&color=990000&label=UNFORTUNATE+VISITORS](https://komarev.com/ghpvc/?username=JustLachin\&style=for-the-badge\&color=990000\&label=UNFORTUNATE+VISITORS)" />
+
+\</div>
 
 ---
 
-## OH, YOU DON'T KNOW ME?
+## 01 / THE PERSON BEHIND THE PROBLEM
 
-That's adorable.
+```bash
+$ sudo identify JustLachin
+```
+
+> Access granted. Unfortunately.
 
 I'm **Lachin** — a developer from Antalya, Türkiye.
 
-I build things, break expectations, and occasionally break production. Nobody's perfect. Except my confidence, obviously.
+I turn caffeine into questionable decisions, questionable decisions into code, and code into things that somehow work.
 
-- I write code. Sometimes it even works.
-- I learn technologies faster than I learn from my mistakes.
-- I enjoy solving problems, especially the ones I created myself.
-- I have expensive taste in projects and questionable taste in sleep schedules.
-- I don't need to be the smartest person in the room. Just the most annoying one.
+I like building things that make people ask questions.
 
-> "I'm not arrogant. I'm just rarely impressed."
+Preferably: *"How the hell did he do that?"*
 
-## MY LITTLE BAG OF TRICKS
+- I build because I can. I improve because I refuse to lose.
+- I enjoy breaking things almost as much as building them.
+- I have a suspicious relationship with perfectionism.
+- I believe documentation is important. Reading it is optional.
+- I don't have an ego problem. My ego has a developer.
 
-<div align="center">
+**My biggest flaw?** I sometimes underestimate how much better I am at procrastinating than programming.
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,vue,nodejs,docker,firebase,git,github&theme=dark" />
+## 02 / WEAPONS OF CHOICE
 
-</div>
+\<div align="center">
 
-I use these tools to make computers do things they probably weren't emotionally prepared for.
+\<img src="[https://skillicons.dev/icons?i=js,ts,python,html,css,react,vue,nodejs,docker,firebase,git,github&theme=dark](https://skillicons.dev/icons?i=js,ts,python,html,css,react,vue,nodejs,docker,firebase,git,github\&theme=dark)" />
 
-## THE MASTERPIECES (AND OCCASIONAL CRIMES)
+\</div>
 
-<div align="center">
+I use technology to solve problems.
 
-<img height="165" src="https://github-readme-stats-orcin-iota-76.vercel.app/api?username=JustLachin&show_icons=true&theme=transparent&hide_border=true&title_color=FF3333&icon_color=FF3333&text_color=ffffff" />
+Sometimes the problem is the technology.
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=JustLachin&theme=transparent&hide_border=true&ring=FF3333&fire=FF3333&currStreakLabel=FF3333&sideLabels=ffffff&dates=888888" />
+Sometimes the problem is me.
 
-<img width="65%" src="https://github-readme-stats-orcin-iota-76.vercel.app/api/top-langs/?username=JustLachin&layout=compact&theme=transparent&hide_border=true&title_color=FF3333&text_color=ffffff" />
+Either way, something gets shipped.
 
-</div>
+## 03 / THE DAMAGE REPORT
 
-## MY DEVELOPMENT PROCESS
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats-orcin-iota-76.vercel.app/api?username=JustLachin&show_icons=true&theme=transparent&hide_border=true&title_color=FF3333&icon_color=FF3333&text_color=ffffff](https://github-readme-stats-orcin-iota-76.vercel.app/api?username=JustLachin\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=FF3333\&icon_color=FF3333\&text_color=ffffff)" />
+
+\<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=JustLachin&theme=transparent&hide_border=true&ring=FF3333&fire=FF3333&currStreakLabel=FF3333&sideLabels=ffffff&dates=888888](https://github-readme-streak-stats.herokuapp.com/?user=JustLachin\&theme=transparent\&hide_border=true\&ring=FF3333\&fire=FF3333\&currStreakLabel=FF3333\&sideLabels=ffffff\&dates=888888)" />
+
+\<img width="65%" src="[https://github-readme-stats-orcin-iota-76.vercel.app/api/top-langs/?username=JustLachin&layout=compact&theme=transparent&hide_border=true&title_color=FF3333&text_color=ffffff](https://github-readme-stats-orcin-iota-76.vercel.app/api/top-langs/?username=JustLachin\&layout=compact\&theme=transparent\&hide_border=true\&title_color=FF3333\&text_color=ffffff)" />
+
+\</div>
+
+\<sub>Numbers don't tell the whole story. But they do make a nice screenshot.\</sub>
+
+## 04 / HOW LEGENDS ARE MADE
 
 ```text
-01. Have a genius idea.
-02. Ignore all reasonable alternatives.
-03. Start coding without reading the documentation.
-04. Blame the framework.
-05. Discover it was my fault.
-06. Fix it and act like nothing happened.
-07. Push to GitHub.
-08. Call it engineering.
+[01] Get an idea nobody asked for.
+[02] Decide it's worth building anyway.
+[03] Open 47 browser tabs.
+[04] Write 300 lines of code.
+[05] Break something completely unrelated.
+[06] Fix it at 3 AM.
+[07] Push everything to production.
+[08] Pretend this was the plan all along.
 ```
 
-## A FEW WORDS FOR MY ADMIRERS
+**Engineering. Or a very expensive personality disorder.**
+
+## 05 / TERMINAL CONFESSIONS
 
 ```bash
 $ whoami
 JustLachin
 
-$ sudo impress-me
+$ uptime
+Long enough to become the problem.
+
+$ sudo make-me-impressed
+[sudo] password:
 Permission denied.
 
-$ cat ego.txt
-I know what I'm doing.
-Usually.
-Don't fact-check the usually.
+$ cat /etc/personality
+confidence=100%
+humility=null
+sleep=undefined
+patience=deprecated
 
-$ cat motivation.txt
-If someone else can build it,
-I can build it better.
-If not, congratulations:
-you just found my next project.
+$ git status
+On branch main
+Your expectations are behind.
+
+$ echo $MOTIVATION
+I haven't finished being better yet.
 ```
 
-## WANNA WORK WITH ME?
+## 06 / A MESSAGE TO THE COMPETITION
 
-Bring me something interesting.
+I'm not here to convince anyone.
 
-A challenging project, a ridiculous idea, a problem nobody wants to touch.
+I'm here to build things, learn things, and occasionally make the impossible look unnecessarily easy.
 
-Just don't bring me a "quick little fix" that turns into a three-week archaeological expedition through your codebase.
+There will always be someone smarter.
 
-I've got standards. Somewhere.
+There will always be someone faster.
 
-<div align="center">
+And there will always be someone who thinks they can do it better.
 
-<a href="https://github.com/JustLachin">
-<img src="https://img.shields.io/badge/ FOLLOW%20ME -000000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+**Good. I need the entertainment.**
 
-<br/><br/>
+## 07 / BUSINESS, PLEASURE & BAD DECISIONS
 
-### YOU'VE REACHED THE END. 
-### YOUR TASTE IS CLEARLY EXCELLENT.
+Have an interesting project?
 
-<sub>Built with caffeine, audacity, and absolutely no shortage of self-esteem.</sub>
+A ridiculous idea?
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:8B0000,100:FF2400&height=120&section=footer" width="100%" />
+Something that shouldn't work but absolutely needs to?
 
-</div>
+I'm listening.
+
+Just don't call it a *five-minute task* unless you want to become part of my villain origin story.
+
+\<div align="center">
+
+\<a href="[https://github.com/JustLachin](https://github.com/JustLachin)"> \<img src="[https://img.shields.io/badge/GITHUB-FOLLOW%20IF%20YOU%20CAN-990000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-FOLLOW%20IF%20YOU%20CAN-990000?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\<br/>\<br/>
+
+### YOU MADE IT THIS FAR.
+
+### I RESPECT YOUR QUESTIONABLE TASTE.
+
+*Stay curious. Stay dangerous. Ship something.*
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:450000,70:990000,100:000000&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,35:450000,70:990000,100:000000\&height=130\&section=footer)" width="100%"/>
+
+\</div>
